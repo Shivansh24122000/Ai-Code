@@ -1,0 +1,8 @@
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <OutputType>Library</OutputType>
+    <AssemblyName>OfficeManagementSystem.DAL</AssemblyName>
+    <RootNamespace>OfficeManagementSystem.DAL</RootNamespace>
+  </PropertyGroup>
+</Project>

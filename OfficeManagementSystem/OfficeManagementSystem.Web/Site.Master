@@ -1,0 +1,18 @@
+<%@ Master Language="C#" AutoEventWireup="true" CodeBehind="Site.Master.cs" Inherits="OfficeManagementSystem.Web.SiteMaster" %>
+<!DOCTYPE html>
+<html>
+<head runat="server">
+    <title>Office Management System</title>
+    <link href="/Content/site.css" rel="stylesheet" />
+</head>
+<body>
+    <form id="form1" runat="server">
+        <div class="top-nav">
+            <h2>Office Management System</h2>
+            <asp:Label ID="lblUser" runat="server"></asp:Label>
+            <asp:LinkButton ID="btnLogout" runat="server" OnClick="btnLogout_Click">Logout</asp:LinkButton>
+        </div>
+        <asp:ContentPlaceHolder ID="MainContent" runat="server"></asp:ContentPlaceHolder>
+    </form>
+</body>
+</html>

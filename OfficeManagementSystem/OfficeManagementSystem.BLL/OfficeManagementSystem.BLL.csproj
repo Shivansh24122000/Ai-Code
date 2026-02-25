@@ -1,0 +1,11 @@
+<Project ToolsVersion="12.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <TargetFrameworkVersion>v4.5</TargetFrameworkVersion>
+    <OutputType>Library</OutputType>
+    <AssemblyName>OfficeManagementSystem.BLL</AssemblyName>
+    <RootNamespace>OfficeManagementSystem.BLL</RootNamespace>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\OfficeManagementSystem.DAL\OfficeManagementSystem.DAL.csproj" />
+  </ItemGroup>
+</Project>
